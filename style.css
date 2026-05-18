@@ -1,0 +1,251 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+.container{
+    height: 100vh;
+    width: 100%;
+    background-color: aqua;
+    display: flex;
+    position: relative;
+}
+
+/* .overlay{
+    height : 100%;
+    width : 100%;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.1);
+    position: absolute;
+} */
+
+
+:root{
+    /* Fighter Planes Size */
+    --height : 7rem;
+    --width : 7rem;
+
+    
+    /* Main Fighter Plane Movements */
+    --mcX : 400px;
+    --mcY : 400px;
+
+    /* Enemy Jet Positions */
+    --figher1X : 50px;
+    --figher1Y : 50px;
+
+    --figher2X : 300px;
+    --figher2Y : 50px;
+    
+    --figher3X : 600px;
+    --figher3Y : 50px;
+    
+    --figher4X : 800px;
+    --figher4Y : 50px;
+
+    /* Stones Positions */
+    --stone1Y : -100;
+    --stone2Y : -200; 
+    --stone3Y : -150; 
+    --stone4Y : -250;
+    --stone5Y : -50;
+    
+    /*  */
+    --stone1X : 100;
+    /* rotate Stones */
+    --rotateStone : 0deg;
+
+    /* Life / health */
+    --life-health : 100%;
+
+    /* Bullet Position */
+    /* --xAxisPositionOfBullet : 400px; */
+}
+
+
+
+.main-game{
+    height: 100vh;
+    width: 75%;
+    background-image: url('./img/background.jpg');
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.mc{
+    height: var(--height);
+    width: var(--width);
+    object-fit: cover;
+    position: absolute;
+    z-index: 10;
+    transform: translate(var(--mcX), var(--mcY));
+    transition: transform 0.4s linear;
+}
+
+
+.enemy{
+    position: absolute;
+    height: var(--height);
+    width: var(--width);
+}
+
+
+.fighter1{
+    transform: translate(var(--figher1X), var(--figher1Y));
+    transition: transform 0.2s linear;
+}
+
+.fighter2{
+    transform: translate(var(--figher2X), var(--figher2Y));
+    transition: transform 0.2s linear;
+}
+
+.fighter3{
+    transform: translate(var(--figher3X), var(--figher3Y));
+    transition: transform 0.2s linear;
+}
+
+.fighter4{
+    transform: translate(var(--figher4X), var(--figher4Y));
+    transition: transform 0.2s linear;
+}
+
+@keyframes rotate{
+    to {
+        transform: rotate(0deg);
+    } 
+    from{
+        transform: rotate(360deg);
+    }
+}
+
+.stone{
+    height: 3rem;
+    width: 3rem;
+    object-fit: cover;
+    offset-rotate: auto;
+    /* animation: rotate 1.2s linear 0.2s infinite normal; */
+    position: absolute;
+    z-index: 9;
+}
+
+
+.stone1{
+    left: 120px;
+    transform: translateY(var(--stone1Y)) rotate(var(--rotateStone));
+    transition: transform 0.5s linear;
+    /* position: absolute; */
+}
+.stone2{
+    left: 400px;
+    transform: translateY(var(--stone2Y)) rotate(var(--rotateStone));
+    transition: transform 0.5s linear;
+}
+.stone3{
+    left: 600px;
+    transform: translateY(var(--stone3Y)) rotate(var(--rotateStone));
+    transition: transform 0.5s linear;
+}
+.stone4{
+    left: 750px;
+    transform: translateY(var(--stone4Y)) rotate(var(--rotateStone));
+    transition: transform 0.5s linear;
+}
+.stone5{
+    left: 900px;
+    transform: translateY(var(--stone5Y)) rotate(var(--rotateStone));
+    transition: transform 0.5s linear;
+}
+
+
+.My-bullet{
+    height: 1.1rem;
+    width: 0.7rem;
+    object-fit: cover;
+    position: absolute;
+    transition: all;
+}
+
+
+.hid-stones{
+    display: none;
+}
+
+
+.setting{
+    height: 100vh;
+    width: 25%;
+    color: white;
+    background-color: rgb(75, 75, 75);
+    flex-direction: column;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.My-Power{
+    text-align: center;
+    width: 90%;
+}
+
+
+.Area-Power{
+    height: 2rem;
+    width: 90%;
+    padding: 2px;
+    border: 2px solid yellow;
+    border-radius: 9px;
+}
+
+.life{
+    height: 100%;
+    width: var(--life-health);
+    transition: width 1s linear;
+    border-radius: 6px;
+    background-color: white;
+}
+
+.logo{
+    height: 8rem;
+    width: 8rem;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.danger{
+    background-color: red;
+}
+
+.game-over-panel{
+    height: 20rem;
+    width: 15rem;
+    border-radius: 6px;
+    background-color: #B3DEC1;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    gap: 30px;
+    position: absolute;
+}
+
+.reset-game{
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    background-color: #8E936D;
+    box-shadow: 0px 2px 2px grey;
+}
+
+
+.reset-game:hover{
+    cursor: pointer;
+    background-color: #0caca9;
+}
