@@ -128,7 +128,6 @@ function meteorois(ctime) {
     stoneMovementStopId = requestAnimationFrame(meteorois);
 }
 
-
 meteorois();
 
 
@@ -327,3 +326,27 @@ function updateBullets() {
 // requestAnimationFrame(updateBullets);
 
 
+// fighter Plane 1
+let fighter1Xaxis = 0;
+let fighter1Yaxis = 0;
+
+
+// Enemy plane Movements
+const EnemyPlaneMovementsfunc = () => {
+
+    plane1.style.setProperty('--fighter1X', `${fighter1Xaxis}px`);
+    plane1.style.setProperty('--fighter1Y', `${fighter1Yaxis}px`);
+    
+    if (fighter1Xaxis < 150) {
+        // fighter1Xaxis += 10;
+        // fighter1Yaxis += 10;
+    } else {
+        fighter1Xaxis -= 10;
+        fighter1Yaxis -= 10;
+    }
+
+    console.log(fighter1Xaxis, fighter1Yaxis);
+}
+
+
+// setInterval(EnemyPlaneMovementsfunc, 100);

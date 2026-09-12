@@ -33,17 +33,17 @@
     --mcY : 400px;
 
     /* Enemy Jet Positions */
-    --figher1X : 50px;
-    --figher1Y : 50px;
+    --fighter1X : 50px;
+    --fighter1Y : 50px;
 
-    --figher2X : 300px;
-    --figher2Y : 50px;
+    --fighter2X : 300px;
+    --fighter2Y : 50px;
     
-    --figher3X : 600px;
-    --figher3Y : 50px;
+    --fighter3X : 600px;
+    --fighter3Y : 50px;
     
-    --figher4X : 800px;
-    --figher4Y : 50px;
+    --fighter4X : 800px;
+    --fighter4Y : 50px;
 
     /* Stones Positions */
     --stone1Y : -100;
@@ -94,22 +94,22 @@
 
 
 .fighter1{
-    transform: translate(var(--figher1X), var(--figher1Y));
+    transform: translate(var(--fighter1X), var(--fighter1Y));
     transition: transform 0.2s linear;
 }
 
 .fighter2{
-    transform: translate(var(--figher2X), var(--figher2Y));
+    transform: translate(var(--fighter2X), var(--fighter2Y));
     transition: transform 0.2s linear;
 }
 
 .fighter3{
-    transform: translate(var(--figher3X), var(--figher3Y));
+    transform: translate(var(--fighter3X), var(--fighter3Y));
     transition: transform 0.2s linear;
 }
 
 .fighter4{
-    transform: translate(var(--figher4X), var(--figher4Y));
+    transform: translate(var(--fighter4X), var(--fighter4Y));
     transition: transform 0.2s linear;
 }
 
